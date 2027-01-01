@@ -4,7 +4,7 @@ using System.Text;
 
 namespace DateBaseCourseLabThree.Enums
 {
-    internal enum InformationalMessages
+    internal enum InformationalMessage
     {
         NoClassesExist,
         NoStudentsExist,

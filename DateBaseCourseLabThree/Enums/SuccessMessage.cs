@@ -4,7 +4,7 @@ using System.Text;
 
 namespace DateBaseCourseLabThree.Enums
 {
-    internal enum SuccessMessages
+    internal enum SuccessMessage
     {
         StudentAdded,
         EmployeeAdded
