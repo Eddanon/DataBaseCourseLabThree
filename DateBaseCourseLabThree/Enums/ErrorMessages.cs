@@ -11,11 +11,14 @@ namespace DateBaseCourseLabThree.Enums
         NonIntegerValue,
         InvalidNameLength,
         ImpossibleDate,
-        IncorrectDateFormat,
+        InvalidDateFormat,
 
         // Student
         NonTwelveDigitSsn,
         InvalidBirthYear,
         SsnAlreadyExists,
+
+        // Employee
+        InvalidEmployeePosition
     }
 }
