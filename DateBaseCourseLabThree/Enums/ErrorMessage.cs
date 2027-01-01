@@ -4,7 +4,7 @@ using System.Text;
 
 namespace DateBaseCourseLabThree.Enums
 {
-    internal enum ErrorMessages
+    internal enum ErrorMessage
     {
         // Common
         InvalidMenuChoice,
